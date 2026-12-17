@@ -5,7 +5,7 @@ summary: Adding a YubiKey gives you a new way in, and the old ones keep working.
 ---
 
 <p class="abstract">
-A YubiKey (or other hardware "security key"; I'm not affiliated with Yubi but they have a good reputation) is the best protection most people can get for their online accounts.  The setup instructions are scattered across every website you use, and most of them skip the fact that makes the whole thing much less scary, so I'll start with that.
+A YubiKey (or other hardware "security key"; I'm not affiliated with Yubico but they have a good reputation) is the best protection most people can get for their online accounts.  The setup instructions are scattered across every website you use, and most of them skip the fact that makes the whole thing much less scary, so I'll start with that.
 </p>
 
 ### Adding a YubiKey doesn't remove anything
