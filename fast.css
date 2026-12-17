@@ -28,6 +28,13 @@ p {
 }
 
 
+/* Images shrink to fit the text column */
+img {
+		max-width: 100%;
+		height: auto;
+}
+
+
 /* ABSTRACTS */
 /* Abstracts are a class defined in the CSS file.
 	They use a smaller font, with tighter line spacing, and reduced column width.

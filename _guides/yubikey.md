@@ -1,0 +1,102 @@
+---
+title: How to set up a YubiKey without locking yourself out
+category: security
+summary: Adding a key gives you a new way in, and the old ones keep working. Setup, the two-key rule, and when to delete SMS codes.
+---
+
+<p class="abstract">
+A YubiKey (or any hardware "security key") is the best protection most people can get for their online accounts.  The setup instructions are scattered across every website you use, and most of them skip the fact that makes the whole thing much less scary, so I'll start with that.
+</p>
+
+### Adding a key doesn't remove anything
+
+When you add a YubiKey to an account, you're adding a new way to sign in.  Your password, your text-message codes and your authenticator app all keep working as before, until you go back and remove them yourself.  It's like getting a second key cut for the same front door.
+
+So you can't lock yourself out by adding a key.  The risky step is removing the old methods, and you'll do that on purpose, weeks from now, once you trust the key.
+
+### Why bother?
+
+Most break-ins don't take any real hacking.  Someone sends you to a fake website that looks like the real one, you type your password and your code into it, and they use them on the real site a few seconds later.  Text-message (SMS) codes have an extra problem: criminals can talk your phone company into moving your number to their SIM card, and after that your codes go to them.  A SIM-swap attack can happen even if **you** make no mistakes at all, someone just needs to know your phone number!
+
+A YubiKey stops both.  It checks the web address itself, so on `micros0ft-login.com` it won't answer at all, however convincing the page looks (you don't have to spot the fake).  It's a physical object, so someone on the internet can't copy it; they'd need it in their hand plus your PIN.  And there's no code to type or read aloud, so a scammer on the phone has nothing to talk you out of.
+
+### Always have two keys
+
+Register at least two keys on every account (a third if you're prone to losing things).  One lives on your keyring, the other somewhere safe at home, like a desk drawer.
+
+If you register only one key and lose it, you fall back on whatever other sign-in methods are still on the account.  Once you've removed those (see below), losing your only key can mean losing the account permanently, because many services have no way to let you back in.  I still think that's the right trade.  Permanent lockout is rare, and a second key makes it rarer, while people get robbed through phished passwords and hijacked phone numbers all the time.
+
+So when you add a key to an account, add both keys right then.  If you tell yourself you'll add the spare later, you won't.
+
+### Setting it up on an account
+
+Every website words this differently, but the steps are nearly always the same.
+
+1. Sign in to the account normally, on a computer.
+2. Find the security settings.  Look for "Security", "Sign-in & security", "2-step verification", or "Login settings".
+3. Look for an option called "Security key", "Passkey", or "Add a new way to sign in".
+
+   Be careful here.  When you choose "passkey", most sites (and Windows, and phones) steer you toward saving it on the computer or phone you're using right now, and that's the big obvious button.  The option for your YubiKey is usually smaller, greyer, and vaguely worded: "Use another device", "Use a security key", "External security key", or tucked under "More options".  On Google, for example, the big blue "Create a passkey" button saves it to this computer, and the pale "Use another device" button next to it is the one you want.
+
+   ![Google's "Create a passkey for your Google Account" pop-up. A large blue "Create a passkey" button saves the passkey to this computer; beside it, a pale "Use another device" button is the option for a hardware security key.](/images/google-passkey-use-another-device.png)
+
+   *Google's pop-up.  "Use another device" puts the passkey on your YubiKey.*
+
+   This matters because a passkey saved on your laptop turns your laptop into the key.  Anyone who steals it and gets past its lock screen gets your accounts too.  A passkey on the YubiKey stays on the YubiKey.  If you click the wrong button, delete that passkey from the account's list and add the YubiKey instead.
+4. Plug in the key (or tap it to your phone, if it's an NFC model) when asked, and touch the metal contact when it blinks.
+5. If asked, set or enter the key's PIN.  The name is misleading: it doesn't have to be a number, and it can mix letters, numbers and symbols like a password.
+
+   The PIN unlocks the key itself.  You set it once, on the key, and websites never see it.  The key then holds the real secret, a super-strong password it makes up for each website, which never leaves the key and which you never see or type.  So the PIN only has to stop someone who has physically stolen your key, and the key enforces that by locking itself after a handful of wrong guesses (resetting it wipes it).  That's why the PIN can be something memorable.  Use the SAME PIN on both keys, since the bigger danger is forgetting the PIN on the spare you touch once a year.
+6. Give the key a name, like "Keyring key" or "Home key".
+7. Repeat steps 3 through 6 with your second key.
+8. Test it: sign out, then sign back in using the key.  Do this on each account before moving on.
+
+You can plug and unplug the key whenever you like.  There are no files on it to corrupt and no "eject" step, because your computer treats it as a simple input device, a lot like a keyboard with one key.  If you pull it out in the middle of setup, that attempt fails, and you plug it back in and try again.
+
+Start with your email account.  Almost every other site sends its "reset your password" link to your email, so whoever controls your email can get into nearly everything else.  Then do your bank, your password manager if you use one, and anything with money or medical records.
+
+### Let your main account do the work
+
+You don't have to put a key on every site you've ever signed up for.  For most people the simplest safe setup is to protect one main account (usually Google, Microsoft or Apple) with the keys, and then use the "Sign in with Google" (or Microsoft, or Apple) button everywhere else that offers it.  Every one of those sites is then protected by your YubiKey, and there's one fewer password to reuse or forget.
+
+This puts a lot of eggs in one basket, but your eggs are mostly there already, since your email can reset the password on nearly every other site anyway.  The new risk is getting locked out of the main account, because then you're locked out of everything that signs in through it.  That's one more reason for two keys and printed recovery codes.
+
+I HATE giving Google a list of every site I use, and I do it anyway, because with AI-assisted hacking getting cheaper by the month, a stolen password is the bigger danger.  For what it's worth, Google does promise in writing that it "doesn't use information or activity from Sign in with Google for ads or any other Google product" ([Google's help page](https://support.google.com/accounts/answer/12921417)).  Google still knows which sites you've linked (you can see the list under "Third-party connections" in your Google Account), and that promise is company policy rather than law.  Apple goes further and says it "does not track what apps or websites you sign in to or when" ([Apple's page](https://www.apple.com/legal/privacy/data/en/sign-in-with-apple/)), and Sign in with Apple can give each site a made-up email address instead of your real one.
+
+### Microsoft
+
+Microsoft makes this confusing, because three different things can all get called "your Microsoft password":
+
+- Your Windows sign-in, the PIN or password that unlocks this computer.  Setting up a YubiKey for Windows sign-in (or "Windows Hello") protects that one computer and does nothing for your email.
+- Your Microsoft account, the online account behind Outlook.com, Hotmail, OneDrive and Xbox.  This is the one that protects personal Outlook email.
+- A work or school account.  If your Outlook email comes through an employer, their IT department runs that account and decides what's allowed, so ask them.
+
+For a personal Outlook or Hotmail address, go to account.microsoft.com, sign in, open "Security", then look for "Advanced security options" or "Manage how I sign in", and choose "Add a new way to sign in or verify" and then "Use a security key".  Microsoft rearranges these menus often, so the wording may be a bit different; you're looking for the page that lists the account's sign-in methods.
+
+If you set up your key "on Windows" before and aren't sure which of these you did, check that list on account.microsoft.com.  If your keys aren't on it, your email isn't protected by them yet.
+
+### Living with it for a while
+
+Use the keys for a few weeks, on your computer, your phone, and whatever else you sign in from.  Try the spare key from home now and then to make sure it works.  The old methods will keep working this whole time, which is expected.
+
+### Then remove the weak methods, starting with SMS
+
+Once you trust the keys, go back into each account's security settings and remove the weaker sign-in options, text-message codes first.  As long as SMS is still listed, someone who hijacks your phone number can use it to get in, and the YubiKey doesn't help you at all.
+
+Before you remove anything from an account, make sure both keys are registered on it and both have been tested.  Save the account's backup or recovery codes if it offers them, print them, and keep them with the spare key.  And do one account at a time.
+
+Some sites won't let you remove SMS entirely, or insist on keeping a phone number for "account recovery".  Do what you can; moving SMS from a sign-in method to recovery-only still helps.
+
+### What about the recent encryption news?
+
+In early December 2026, Anthropic and OpenAI said their AI models had found weaknesses in some of the math that secures the internet.  The details haven't been published, but the industry's response suggests the most common kind of "elliptic curve" encryption is the one affected.  The US and UK governments say it isn't an immediate threat to ordinary people.
+
+A YubiKey is still far better than SMS codes or an authenticator app.  The part that protects you from fake websites (the key checking the real address) doesn't depend on this math at all.  The website decides which math to use, from the options your key supports.  Newer YubiKeys support stronger options than older ones, but you can't upgrade the built-in software on a key you already own, and each website has to ask for the stronger option.  I expect sites to start doing that over the next few months.  For now, set up your keys, and if a website asks you to re-register them later, do it.
+
+Security keys are the digital half of getting ready for a bumpier few years.  For the physical half (a few days of food and water, cash in small bills, printed statements, a family code word), see my ["Seeing the future"](https://canaryinstitute.ai/blog/seeing-the-future/) at Canary Institute.
+
+### If you're helping others (or a business)
+
+Start with the fact that adding a key doesn't take anything away, and insist on two keys per person, registered on every account the same day.
+
+For a business, protect whoever runs email and the admin accounts first.  The phrase to use with IT is "phishing-resistant MFA", which means security keys or passkeys, and it's what the US Cybersecurity and Infrastructure Security Agency (CISA) recommends.  If IT says the company already does MFA, ask whether it's text messages or push notifications, because neither of those counts.
