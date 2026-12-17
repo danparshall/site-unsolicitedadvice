@@ -28,6 +28,12 @@ The difference is what happens when someone gets into the device.  A passkey on 
 
 A hardware key keeps its secrets on a separate chip that won't hand them over, not even to the computer it's plugged into, and it does nothing until a person physically touches it.  Malware can't copy the secrets off it, and an attacker on the other side of the world can't press the button.  (Malware could still misuse a session you've already signed into, so keep your devices updated anyway.)  That's why this guide puts your passkeys on the YubiKey.
 
+### Why not a fingerprint key?
+
+Some keys (and most phones) let you unlock with a fingerprint instead of a PIN.  Your fingerprint never leaves the key, so websites never see it, but it's still a poor secret.  You leave copies on every glass you touch, many countries take them at the border, and in 2015 hackers stole the fingerprints of 5.6 million people from the US Office of Personnel Management, which keeps the files on security-clearance applicants.  If someone steals your key, a PIN is something they have to guess, but your fingerprint is something they might be able to copy.  You can't change your fingerprints once they leak, and someone can press your finger to a sensor while you're asleep or held down.
+
+As the saying goes in security circles, biometrics are a username, not a password: they say who you are, but they can't keep a secret.  So get the regular YubiKey and use a PIN.
+
 ### Always have two keys
 
 Register at least two keys on every account (a third if you're prone to losing things).  One lives on your keyring, the other somewhere safe at home, like a desk drawer.
