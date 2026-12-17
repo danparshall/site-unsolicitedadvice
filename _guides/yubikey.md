@@ -20,6 +20,14 @@ Most break-ins don't take any real hacking.  Someone sends you to a fake website
 
 A YubiKey stops both.  It checks the web address itself, so on `micros0ft-login.com` it won't answer at all, however convincing the page looks (you don't have to spot the fake).  It's a physical object, so someone on the internet can't copy it; they'd need it in their hand plus your PIN.  And there's no code to type or read aloud, so a scammer on the phone has nothing to talk you out of.
 
+### Passkeys on your phone or laptop vs. on a hardware key
+
+A "passkey" can live in two places: on your phone or computer (often synced through your Google, Apple or password-manager account), or on a hardware key like a YubiKey.  Both kinds stop fake websites, because a passkey only works on the real site's address.
+
+The difference is what happens when someone gets into the device.  A passkey on your laptop is only as safe as your laptop.  If malware gets in, or someone steals the laptop and gets past the lock screen, or someone takes over the account that syncs your passkeys, they can use your passkeys too.  AI models are now finding security holes in every major operating system, so I don't assume ANY computer or phone is safe.
+
+A hardware key keeps its secrets on a separate chip that won't hand them over, not even to the computer it's plugged into, and it does nothing until a person physically touches it.  Malware can't copy the secrets off it, and an attacker on the other side of the world can't press the button.  (Malware could still misuse a session you've already signed into, so keep your devices updated anyway.)  That's why this guide puts your passkeys on the YubiKey.
+
 ### Always have two keys
 
 Register at least two keys on every account (a third if you're prone to losing things).  One lives on your keyring, the other somewhere safe at home, like a desk drawer.
