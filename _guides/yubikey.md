@@ -28,7 +28,7 @@ The difference is what happens when someone gets into the device.  A passkey on 
 
 A hardware key keeps its secrets on a separate chip that won't hand them over, not even to the computer it's plugged into, and it does nothing until a person physically touches it.  Malware can't copy the secrets off it, and an attacker on the other side of the world can't press the button.  (Malware could still misuse a session you've already signed into, so keep your devices updated anyway.)  That's why this guide puts your passkeys on the YubiKey.
 
-### Why not a fingerprint YubiKey?
+### Why not use your fingerprint?
 
 Some hardware keys (and most phones) let you unlock with a fingerprint instead of a PIN.  Your fingerprint never leaves the hardware key, so websites never see it, but it's still a poor secret.  You leave copies on every glass you touch, many countries take them at the border, and in 2015 hackers stole the fingerprints of 5.6 million people from the US Office of Personnel Management, which keeps the files on security-clearance applicants.  If someone steals your YubiKey, a PIN is something they have to guess, but your fingerprint is something they might be able to copy.  You can't change your fingerprints once they leak, and someone can press your finger to a sensor while you're asleep or held down.  Facial recognition is only marginally better.
 
@@ -56,11 +56,11 @@ Every website words this differently, but the steps are nearly always the same.
 
    *Google's pop-up.  "Use another device" puts the passkey on your YubiKey.*
 
-   This matters because a passkey saved on your laptop turns your laptop into the hardware key.  Anyone who steals it and gets past its lock screen gets your accounts too.  A passkey on the YubiKey stays on the YubiKey.  If you click the wrong button, delete that passkey from the account's list and add the YubiKey instead.
+   This matters because a passkey saved on your laptop turns your laptop into the thing that unlocks your accounts.  Anyone who steals it and gets past its lock screen gets your accounts too.  A passkey on the YubiKey stays on the YubiKey.  If you click the wrong button, delete that passkey from the account's list and add the YubiKey instead.
 4. Plug in the YubiKey (or tap it to your phone, if it's an NFC model) when asked, and touch the metal contact when it blinks.
 5. If asked, set or enter the YubiKey's PIN.  The name is misleading: it doesn't have to be a number, and it can mix letters, numbers and symbols like a password.
 
-   The PIN unlocks the YubiKey itself.  You set it once, on the YubiKey, and websites never see it.  The YubiKey then holds the real secret, a super-strong password it makes up for each website, which never leaves the YubiKey and which you never see or type.  So the PIN only has to stop someone who has physically stolen your YubiKey, and the YubiKey enforces that by locking itself after a handful of wrong guesses (resetting it wipes it).  That's why the PIN can be something memorable.  Use the SAME PIN on both YubiKeys, since the bigger danger is forgetting the PIN on the spare you touch once a year.
+   The PIN unlocks the YubiKey itself.  You set it once, it's stored on the YubiKey, and websites never see it.  Once unlocked, the YubiKey uses the real secret, a super-strong password it makes up for each website, which never leaves it and which you never see or type.  So the PIN only has to stop someone who has physically stolen your YubiKey, and the YubiKey enforces that by locking itself after a handful of wrong guesses (resetting it wipes it).  That's why the PIN can be something memorable.  Use the SAME PIN on both YubiKeys, since the bigger danger is forgetting the PIN on the spare you touch once a year.
 6. Give the YubiKey a name, like "Keyring key" or "Home key".
 7. Repeat steps 3 through 6 with your second YubiKey.
 8. Test it: sign out, then sign back in using the YubiKey.  Do this on each account before moving on.
