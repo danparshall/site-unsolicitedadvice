@@ -49,6 +49,14 @@ img {
 }
 
 
+/* FOOTNOTES (kramdown's [^name] syntax) */
+.footnotes {
+		font-size: 15px;
+		line-height: 1.4;
+		margin-top: 2em;
+}
+
+
 /* TOPNAV BAR */
 /* mostly stolen from https://www.w3schools.com/howto/howto_js_topnav.asp */
 
