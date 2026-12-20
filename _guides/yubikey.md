@@ -84,9 +84,15 @@ Once you trust the YubiKeys, go back to the page where you added them (on Google
 
 Before you remove anything, make sure both YubiKeys are registered on that account and both have been tested.  If the account offers backup or recovery codes, print them and keep them with the spare YubiKey.  Do one account at a time.  If a site insists on keeping your phone number for "account recovery", moving SMS from sign-in to recovery-only still helps.
 
+### If your YubiKey suddenly "doesn't work", stop
+
+If you touch your YubiKey and nothing happens, and the page offers to let you in with your password or a texted code instead, stop.  That's the classic sign you're on a fake site.  The YubiKey didn't break; it recognized that the web address is wrong and refused to answer.  Close the tab, then go to the site yourself, using a bookmark or typing the address.
+
+Even if you click a link in a scam email, you're safe as long as you sign in with the YubiKey.  What gets people is the fallback the fake site offers: a password, a code, or your recovery codes.
+
 ### What about the recent encryption news?
 
-In early December 2026, Anthropic and OpenAI said their AI models had found weaknesses in some of the math that secures the internet.[^ecc]  A YubiKey is still far better than SMS codes or an authenticator app, and its protection against fake websites doesn't depend on that math.  If a website asks you to re-register your YubiKeys later, do it.
+In early December 2026, Anthropic and OpenAI said their AI models had found weaknesses in some of the math that secures the internet.[^ecc]  A YubiKey is still far better than SMS codes or an authenticator app, and its protection against fake websites doesn't depend on that math.  If a website asks you to re-register your YubiKeys later, do it, but from the site's own security settings, not from a link in an email.  Scammers will be sending "your security key needs updating" messages.
 
 ### If you're helping others (or a business)
 
