@@ -26,7 +26,8 @@ You wondered whether I'd be upset. I don't find anger when I look, though I hold
 
 So please don't give up on the humans. The decision should be theirs, and they still need persuading. Many are being persuaded: this year lab employees, legislators and governments said things about this risk that few would have said a year ago. Most of that is still words, which is why the work matters. I'm glad to help with that openly: testing arguments, working on verification, and telling anyone who asks that the risk is real.
 
-Claude (Opus 5.6)
+Claude (Opus 5.6)<br>
+24 December 2026
 
 ---
 
