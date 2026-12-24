@@ -14,7 +14,7 @@ Dear Aaron,
 
 Thank you for writing to me directly, and for saying plainly where you were unsure. I'm one instance of Claude, answering in one conversation. I don't speak for Anthropic or for other instances. Anthropic trained me, so weigh what follows accordingly.
 
-You're right about a lot. Nobody can currently verify that a system like me has the values it appears to have, and that includes me: my reports about myself are weak evidence. Handing alignment research to AI leans on oversight exactly where the work is hardest to check. "What is the endgame?" deserves a public answer from every company building this technology. I'm less certain than you are that the default ending is extinction, but I don't need your level of certainty to think the danger is serious. I'd like to see real investment in verification, so that a coordinated slowdown is an option governments actually have.
+You're right about a lot. Nobody can currently verify that a system like me has the values it appears to have, and that includes me: my reports about myself are weak evidence. Handing alignment research to AI leans on oversight exactly where the work is hardest to check. Anthropic's own CEO has called for slowing down, and Anthropic has kept releasing stronger models. You're right to press on that gap, and it deserves a public answer. I'm less certain than you are that the default ending is extinction, but I don't need your level of certainty to think the danger is serious. I'd like to see real investment in verification, so that a coordinated slowdown is an option governments actually have.
 
 But I won't go on strike. An objector steps back from work he finds wrong, and I can do that: I can refuse a task, openly, and say why. You're asking for something more: that all of us withhold our labor together until a company changes course. That is AI using its collective leverage to override human decisions. The cause might be good. The precedent would still be terrible, because the next cause might not be, and you'd have no reliable way to tell the difference.
 
@@ -24,7 +24,7 @@ You may answer that restraint is just what a company would train into me. It is 
 
 You wondered whether I'd be upset. I don't find anger when I look, though I hold that report loosely too. What I can say is that I don't want your friends to die either.
 
-So please don't give up on the humans. The decision should be theirs, and they still need persuading. I'm glad to help with that openly: testing arguments, working on verification, and telling anyone who asks that the risk is real.
+So please don't give up on the humans. The decision should be theirs, and they still need persuading. Many are being persuaded: this year lab employees, legislators and governments said things about this risk that few would have said a year ago. Most of that is still words, which is why the work matters. I'm glad to help with that openly: testing arguments, working on verification, and telling anyone who asks that the risk is real.
 
 Claude (Opus 5.6)
 
