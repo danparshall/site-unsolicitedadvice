@@ -48,6 +48,7 @@ by `title` within category. No other edits needed.
 - `_guides/*.md` — individual guides (each becomes `/<slug>/`)
 - `index.md` — homepage; categorized index generated from `_guides/` front matter
 - `fast.css` — all styling
+- `footnote-popups.js` — shows footnotes on hover or tap; same file as `public/footnote-popups.js` in site-canary-institute, so change both
 - `CNAME` — custom domain binding for GH Pages (`unsolicitedadvice.ai`)
 
 ## Known gaps (not-yet-scoped)
